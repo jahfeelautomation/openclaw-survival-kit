@@ -12,7 +12,7 @@ Open an issue and include:
 4. What you did, what you expected, what happened.
 5. Log output if available.
 
-If there's no upstream issue yet, open one there too and link back — these fixes should also exist where the source of the bug is.
+If there's no upstream issue yet, open one there too and link back; these fixes should also exist where the source of the bug is.
 
 ## Adding a new tool
 
@@ -21,7 +21,7 @@ Each tool lives in its own top-level folder and is self-contained. Structure:
 ```
 mytool/
 ├── README.md              # Problem → fix → install → config → rollback
-├── mytool.py              # or .sh / .js — whatever makes sense
+├── mytool.py              # or .sh / .js, whatever makes sense
 ├── mytool.example.yaml    # example config
 ├── install.sh             # optional
 └── test/                  # repro scripts for the bug you're fixing
@@ -52,3 +52,8 @@ Every tool that modifies runtime behavior must ship with at least one test in `t
 ## License
 
 All contributions are MIT-licensed. By opening a PR you agree to release your work under MIT.
+
+## Code of conduct and security
+
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+Report a security problem privately as described in [SECURITY.md](SECURITY.md), not in a public issue.
